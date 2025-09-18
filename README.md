@@ -57,7 +57,7 @@ bash offline_rpb.sh
 
 * ONLINE
   
-Update Configuration in verl/my_scripts/offline_rpb.sh
+Update Configuration in verl/my_scripts/online_rpb.sh
 ```
 model_path_dict['qwen2.5-7b']="Qwen_Qwen2.5-7B" # model hf checkpoint
 data_file_dir='data'
