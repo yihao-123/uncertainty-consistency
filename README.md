@@ -1,6 +1,7 @@
 <h1 style="text-align: center;">Learn More with Less: Uncertainty Consistency Guided Query Selection for RLVR</h1>
 
 ## Abstract
+
 Large Language Models (LLMs) have recently improved mathematical reasoning
 through Reinforcement Learning with Verifiable Reward (RLVR). However, ex-
 isting RLVR algorithms require large query budgets, making annotation costly.
@@ -19,7 +20,7 @@ online variant is strictly negatively correlated with offline PBC and supports o
 timal sample selection. Experiments show our method consistently outperforms
 random and classic AL baselines, achieving full-dataset performance while train-
 ing on only 30% of the data, effectively reducing the cost of RLVR for reasoning
-tasks
+tasks.
 <!-- ## Paper Link:
 [https://arxiv.org/pdf/2509.04027](https://arxiv.org/pdf/2509.04027) -->
 
@@ -55,6 +56,7 @@ bash offline_rpb.sh
 ```
 
 * ONLINE
+  
 Update Configuration in verl/my_scripts/offline_rpb.sh
 ```
 model_path_dict['qwen2.5-7b']="Qwen_Qwen2.5-7B" # model hf checkpoint
